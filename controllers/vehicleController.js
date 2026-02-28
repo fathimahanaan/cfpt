@@ -1,23 +1,6 @@
 import Vehicle from "../models/VehicleModel.js";
 import { NotFoundError } from "../error/customErrors.js";
 
-export const addVehicleData = async (req, res) => {
-  const { activity, type, fuel, unit, kgCO2e } = req.body;
-  const newVehicle = new Vehicle({
-    activity,
-    type,
-    fuel,
-    unit,
-    kgCO2e,
-  });
-  const savedVehicle = await newVehicle.save();
-  res.status(201).json({
-    message: "successfully created new vehicle data",
-    vehicle: savedVehicle,
-    url: `/api/v1/vehicle/${savedVehicle._id}`,
-  });
-};
-
 export const getAllVehicleData = async (req, res) => {
   const vehicles = await Vehicle.find();
   if (!vehicles) throw new NotFoundError("vehicle datas not found");

@@ -9,7 +9,7 @@ import {
   getWeeklyEmissions,
 } from "../controllers/historyController.js";
 import { authenticateUser } from "../middleware/authenticationMiddleware.js";
-import { validateCalculateEmissionsInput } from "../middleware/validationMiddleware.js";
+ 
 
 const router = Router();
 
@@ -17,7 +17,7 @@ const router = Router();
 router.post(
   "/calculate",
   authenticateUser,
-  validateCalculateEmissionsInput,
+ 
   calculateAllEmissions,
 );
 router.get("/weekly", authenticateUser, getWeeklyEmissions);

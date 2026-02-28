@@ -5,23 +5,20 @@ import csv from "csv-parser";
 import * as dotenv from "dotenv";
 import Vehicle from "../models/VehicleModel.js";
 
-// Load environment variables
+ 
 dotenv.config({ path: "../.env" });
 
-console.log("Mongo URI:", process.env.MONGODB_URI); // Optional debug
+console.log("Mongo URI:", process.env.MONGODB_URI);
 
 async function main() {
   try {
-     
     await mongoose.connect(process.env.MONGODB_URI);
     console.log("✅ Connected to MongoDB Atlas");
 
-  
-    await mongoose.connection.db.dropCollection("vehicles").catch(() => {}); // ignore if collection doesn't exist
+    await mongoose.connection.db.dropCollection("vehicles").catch(() => {});  
     console.log("🧹 Existing 'vehicles' collection dropped (if existed).");
 
- 
-    const csvFile = path.join("../data/vehicleEmission.csv"); // Adjust path if needed
+    const csvFile = path.join("../data/vehicleEmission.csv");  
     if (!fs.existsSync(csvFile)) {
       console.error(` CSV file not found at: ${csvFile}`);
       process.exit(1);
@@ -29,7 +26,6 @@ async function main() {
 
     const data = [];
 
-    // 4️⃣ Read and parse CSV
     fs.createReadStream(csvFile)
       .pipe(csv({ mapHeaders: ({ header }) => header.trim() }))
       .on("data", (row) => {
@@ -51,22 +47,20 @@ async function main() {
       })
       .on("end", async () => {
         try {
-          // 5️⃣ Insert all records into MongoDB
           await Vehicle.insertMany(data);
-          console.log(`🚀 ${data.length} records inserted successfully!`);
+          console.log(`${data.length} records inserted successfully!`);
 
-          // 6️⃣ Display a few sample documents
           const sample = await Vehicle.find().limit(5);
-          console.log("✅ Sample documents:\n", sample);
+          console.log(" Sample documents:\n", sample);
         } catch (err) {
-          console.error("❌ Error inserting data:", err);
+          console.error(" Error inserting data:", err);
         } finally {
           mongoose.connection.close();
-          console.log("🔌 MongoDB connection closed.");
+          console.log(" MongoDB connection closed.");
         }
       });
   } catch (err) {
-    console.error("❌ Error:", err);
+    console.error("Error:", err);
     mongoose.connection.close();
   }
 }

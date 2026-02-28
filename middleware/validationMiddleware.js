@@ -21,8 +21,12 @@ const withValidationErrors = (validateValues) => {
   ];
 };
 
-export const validateRegisterInput = withValidationErrors([
-  body("password").notEmpty().withMessage("password is required"),
+ export const validateRegisterInput = withValidationErrors([
+  body("password")
+    .notEmpty()
+    .withMessage("Password is required")
+    .isLength({ min: 5 })
+    .withMessage("Password must be at least 8 characters long"),
 ]);
 
 export const validateLoginInput = withValidationErrors([
@@ -31,36 +35,9 @@ export const validateLoginInput = withValidationErrors([
     .withMessage("UserId is required")
     .isUUID()
     .withMessage("Invalid user id format"),
-  body("password").notEmpty().withMessage("Password is required"),
-]);
-
-export const validateCalculateEmissionsInput = withValidationErrors([
- 
-  ...Object.entries(sections).flatMap(([section, fields]) => {
-    return fields.map((field) =>
-      body(`${section}.${field}`)
-        .if(body(section).exists()) 
-        .notEmpty()
-        .withMessage(`${field.charAt(0).toUpperCase() + field.slice(1)} is required`)
-    );
-  }),
- 
-  body("foodItems")
-    .optional()
-    .isArray()
-    .withMessage("Food items must be an array"),
-  body("foodItems.*.product")
-    .if(body("foodItems").exists())
+  body("password")
     .notEmpty()
-    .withMessage("Food product is required"),
-  body("foodItems.*.amount")
-    .if(body("foodItems").exists())
-    .notEmpty()
-    .withMessage("Food amount is required")
-    .isNumeric()
-    .withMessage("Food amount must be a number"),
-  body("foodItems.*.unit")
-    .if(body("foodItems").exists())
-    .notEmpty()
-    .withMessage("Food unit is required"),
+    .withMessage("Password is required")
+    .isLength({ min: 5 })
+    .withMessage("Password must be at least 5 characters long"),
 ]);

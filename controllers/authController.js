@@ -43,6 +43,7 @@ export const registerUser = async (req, res) => {
     userId: newUser.userId,
     name: newUser.name,
     token,
+   
   });
 };
 export const loginUser = async (req, res) => {
@@ -80,7 +81,7 @@ res.status(200).json({
 });
 };
 
-// ------------------ LOGOUT ------------------
+ 
 export const logout = async (req, res) => {
   res.cookie("token", "logout", {
     httpOnly: true,

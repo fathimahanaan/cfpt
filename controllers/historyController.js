@@ -3,8 +3,9 @@ import Vehicle from "../models/VehicleModel.js";
 import Food from "../models/FoodModel.js";
 import Energy from "../models/EnergyModel.js";
 import { NotFoundError } from "../error/customErrors.js";
-import EmissionRecord from "../models/EmissionRecordModel.js";
+ 
 import { fillMissingDays, predictNextDaysML } from "../utils/emissionHelper.js";
+import EmissionRecord from "../models/emissionRecordModel.js";
 
 // -----------------------------
 // Helper: Get or create today's record
@@ -203,8 +204,21 @@ export const getDailyEmission = async (req, res) => {
 };
 
 export const getHistory = async (req, res) => {
-  const userId = req.user.userId;
-  const records = await EmissionRecord.find({ user: userId }).sort({
+  const { keyword } = req.query;
+
+  const filter = {
+    user: req.user.userId,    
+  };
+
+  if (keyword && keyword.trim() !== "") {
+    filter.$or = [
+      { "vehicle.data.activity": { $regex: keyword, $options: "i" } },
+      { "food.data.product": { $regex: keyword, $options: "i" } },
+      { "energy.data.activity": { $regex: keyword, $options: "i" } },
+    ];
+  }
+
+  const records = await EmissionRecord.find(filter).sort({
     date: -1,
   });
 
@@ -213,7 +227,6 @@ export const getHistory = async (req, res) => {
     data: records,
   });
 };
-
 export const deleteHistory = async (req, res) => {
   const { id } = req.params;
   console.log("DELETE ID:", id);
@@ -254,7 +267,7 @@ export const getDailyPrediction = async (req, res) => {
 
       const dateString = new Date(r.date).toISOString().split("T")[0];
 
-      console.log("📝 Parsed record:", {
+      console.log(" Parsed record:", {
         date: dateString,
         vehicle: vehicleValue,
         food: foodValue,

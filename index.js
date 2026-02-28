@@ -35,7 +35,7 @@ app.use(
         callback(new Error("Not allowed by CORS"));
       }
     },
-    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"], // Ensure all necessary methods are allowed
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],  
     allowedHeaders: ["Content-Type", "Authorization", "X-Requested-With"],
   })
 );
@@ -55,10 +55,10 @@ app.use("/api/v1/auth", authRouter);
 app.use("/api/v1/resources", resourcesRouter);
 
 app.use("*", (req, res) => {
-  res.status(404).json({ message: "not found" }); //this error will trigger when the request route do not match any of the above routes
+  res.status(404).json({ message: "not found" });  
 });
 
-app.use(errorHandlerMiddleware); //all errors other than 404
+app.use(errorHandlerMiddleware);  
 
 const port = process.env.PORT || 3000;
 try {
