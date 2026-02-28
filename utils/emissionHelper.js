@@ -1,6 +1,6 @@
 import { SimpleLinearRegression as SLR } from "ml-regression-simple-linear";
 
-// Fill missing days (forward fill)
+ 
 export function fillMissingDays(data, startDate, endDate) {
   const result = [];
   let lastKnown = { vehicle: 0, food: 0, energy: 0 };

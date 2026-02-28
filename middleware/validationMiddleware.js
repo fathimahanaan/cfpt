@@ -26,7 +26,7 @@ const withValidationErrors = (validateValues) => {
     .notEmpty()
     .withMessage("Password is required")
     .isLength({ min: 5 })
-    .withMessage("Password must be at least 8 characters long"),
+    .withMessage("Password must be at least 5 characters long"),
 ]);
 
 export const validateLoginInput = withValidationErrors([

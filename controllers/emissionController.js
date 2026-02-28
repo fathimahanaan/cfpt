@@ -1,20 +1,32 @@
-import Vehicle from "../models/VehicleModel.js";
+import Energy from "../models/EnergyModel.js";
+
 import { NotFoundError } from "../error/customErrors.js";
+import Food from "../models/FoodModel.js";
+import Vehicle from "../models/VehicleModel.js";
 
-export const getAllVehicleData = async (req, res) => {
-  const vehicles = await Vehicle.find();
-  if (!vehicles) throw new NotFoundError("vehicle datas not found");
-  res.status(200).json(vehicles);
+ export const getFoodOptions = async (req,res)=> {
+  const food = await Food.find();
+   if (!food) throw new NotFoundError("Food data is not found");
+
+   const options = {
+    activities: [...new Set(food.map(v=> v.foodProduct
+))],
+   }
+   res.status(200).json(options);
+}
+
+export const getEnergyOptions = async (req, res) => {
+  const energy = await Energy.find();
+
+  if (!energy.length) throw new NotFoundError("Energy data not found");
+
+  const options = {
+    activities: [...new Set(energy.map((options) => options.Activity))],
+    units: [...new Set(energy.map((options) => options.Unit))],
+  };
+
+  res.status(200).json(options);
 };
-
-
-export const getSingleVehicleData = async (req, res) => {
-  const { id } = req.params;
-  const vehicle = await Vehicle.findById(id);
-  if (!vehicle) throw new NotFoundError("data not found");
-  res.status(200).json(vehicle);
-};
-
 
 export const getVehicleOptions = async (req, res) => {
   const { activity } = req.query;
@@ -37,7 +49,3 @@ export const getVehicleOptions = async (req, res) => {
 
   res.status(200).json(options);
 };
-
-
-
-

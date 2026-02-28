@@ -9,10 +9,7 @@ import cookieParser from "cookie-parser";
 import morgan from "morgan";
 import cors from "cors";
 //router imports
-import vehicleRouter from "./routes/vehicleRouter.js";
-import userRouter from "./routes/userRouter.js";
-import energyRouter from "./routes/energyRouter.js";
-import foodRouter from "./routes/foodRouter.js";
+import emissionRouter from "./routes/emissionRouter.js"
 import historyRouter from "./routes/histroyRouter.js";
 import authRouter from "./routes/authRouter.js";
 import resourcesRouter from "./routes/resourcesRouter.js"
@@ -46,11 +43,8 @@ app.use(cookieParser());
 app.use(morgan("dev"));
 
 //routes
-app.use("/api/v1/vehicle", vehicleRouter);
-app.use("/api/v1/user", userRouter);
-app.use("/api/v1/energy", energyRouter);
-app.use("/api/v1/food", foodRouter);
-app.use("/api/v1/history", historyRouter);
+app.use("/api/v1/emission", emissionRouter);
+ app.use("/api/v1/history", historyRouter);
 app.use("/api/v1/auth", authRouter);
 app.use("/api/v1/resources", resourcesRouter);
 
