@@ -2,6 +2,10 @@ import jwt from "jsonwebtoken";
 import { UnauthorizedError } from "../error/customErrors.js";
 import { UnauthenticatedError } from "../error/customErrors.js";
 
+// References:
+// 1. jsonwebtoken library for JWT authentication (jwt) – jsonwebtoken, https://www.npmjs.com/package/jsonwebtoken
+// 2. Coding style (folder structure, middleware pattern) learned from John Smilga's Node.js course (Smilga, 2023)
+
 export const authenticateUser = (req, res, next) => {
   let token;
 

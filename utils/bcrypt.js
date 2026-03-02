@@ -1,3 +1,8 @@
+// Password hashing implemented using bcryptjs library.
+// Reference (Harvard style):
+// bcryptjs (n.d.) bcryptjs – Optimized bcrypt in JavaScript. 
+// Available at: https://www.npmjs.com/package/bcryptjs
+
 import bcrypt from "bcryptjs";
 
 export const hashPassword = async (password) => {

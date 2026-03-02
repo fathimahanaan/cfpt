@@ -27,9 +27,9 @@ const getOrCreateTodayRecord = async (userId) => {
 // Helper: Calculate total emissions
 // -----------------------------
 const updateTotalEmission = (record) => {
-  const vehicleTotal = record.vehicle?.totalEmission || 0;
+  const vehicleTotal = record.vehicle?.totalEmission || 0; //If any category is empty, it defaults to zero.
   const foodTotal =
-    record.food?.reduce((sum, f) => sum + f.totalEmission, 0) || 0;
+  record.food?.reduce((sum, f) => sum + f.totalEmission, 0) || 0;
   const energyTotal = record.energy?.totalEmission || 0;
 
   record.totalEmission = vehicleTotal + foodTotal + energyTotal;
@@ -47,6 +47,7 @@ export const calculateAllEmissions = async (req, res) => {
   // -----------------------------
   // Vehicle Emission
   // -----------------------------
+  //system finds the correct emission factor and multiplies it by the amount used.
   if (vehicleData) {
     const vehicle = await Vehicle.findOne({
       activity: vehicleData.activity,
@@ -64,6 +65,7 @@ export const calculateAllEmissions = async (req, res) => {
   // -----------------------------
   // Food Emission
   // -----------------------------
+// Food calculation logic was suggested by ChatGPT based on my prompt about multiple food items
   if (foodItems && Array.isArray(foodItems)) {
     const existingFoods = record.food || [];
 
@@ -97,6 +99,7 @@ export const calculateAllEmissions = async (req, res) => {
   // -----------------------------
   // Energy Emission
   // -----------------------------
+  //system finds the correct emission factor and multiplies it by the amount used.
   if (energyData) {
     const factor = await Energy.findOne({
       Activity: energyData.activity,
@@ -124,6 +127,7 @@ export const calculateAllEmissions = async (req, res) => {
   });
 };
 
+//get weekly emission
 export const getWeeklyEmissions = async (req, res) => {
   const userId = req.user.userId;
 
@@ -165,6 +169,9 @@ export const getWeeklyEmissions = async (req, res) => {
   });
 };
  
+// The weekly timeline generation using Array.from() 
+// was implemented with guidance from ChatGPT to ensure 
+// consistent 7-day formatting including missing dates.
 
 export const getDailyEmission = async (req, res) => {
   const userId = req.user.userId;
@@ -185,7 +192,7 @@ export const getDailyEmission = async (req, res) => {
     });
   }
 
-  // Calculate emissions per category
+ 
   const vehicleEmission = record.vehicle ? record.vehicle.totalEmission : 0;
   const foodEmission = record.food
     ? record.food.reduce((sum, item) => sum + item.totalEmission, 0)
@@ -203,6 +210,7 @@ export const getDailyEmission = async (req, res) => {
   });
 };
 
+//get all history
 export const getHistory = async (req, res) => {
   const { keyword } = req.query;
 
@@ -227,6 +235,8 @@ export const getHistory = async (req, res) => {
     data: records,
   });
 };
+
+//delete history
 export const deleteHistory = async (req, res) => {
   const { id } = req.params;
   console.log("DELETE ID:", id);
@@ -246,7 +256,12 @@ export const deleteHistory = async (req, res) => {
 
  
 
- 
+// The machine learning prediction pipeline (data formatting, 
+// filling missing dates, and forecasting next 7 days) was 
+// implemented with assistance from ChatGPT. 
+// The AI helped structure the data preprocessing steps and 
+// integrate the predictNextDaysML() function, while I adapted 
+// it to match my EmissionRecord schema and project requirements.
 
 export const getDailyPrediction = async (req, res) => {
   try {
@@ -282,7 +297,7 @@ export const getDailyPrediction = async (req, res) => {
       };
     });
 
-    console.log("📌 Raw data ready for ML:", rawData);
+    console.log("Raw data ready for ML:", rawData);
 
     const filled = fillMissingDays(
       rawData,
@@ -290,11 +305,11 @@ export const getDailyPrediction = async (req, res) => {
       rawData[rawData.length - 1].date
     );
 
-    console.log("📌 Filled timeline:", filled);
+    console.log("Filled timeline:", filled);
 
     const predicted = predictNextDaysML(filled, 7);
 
-    console.log("📌 Predicted values:", predicted);
+    console.log("Predicted values:", predicted);
 
     res.status(200).json({
       success: true,
@@ -302,7 +317,7 @@ export const getDailyPrediction = async (req, res) => {
     });
 
   } catch (error) {
-    console.error("❌ Prediction error:", error);
+    console.error(" Prediction error:", error);
     res.status(500).json({ success: false, message: "Prediction failed" });
   }
 };

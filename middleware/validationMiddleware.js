@@ -6,6 +6,13 @@ const sections = {
   energyData: ["activity", "unit", "amount"],
 };
 
+// This middleware uses validationResult() from express-validator 
+// to handle request validation errors before proceeding.
+//
+// express-validator (n.d.) express-validator – Server-side validation middleware.
+// Available at: https://www.npmjs.com/package/express-validator
+// (Accessed: 1 March 2026).
+
 const withValidationErrors = (validateValues) => {
   return [
     validateValues,

@@ -4,6 +4,7 @@ import {
   loginUser,
   logout,
   registerUser,
+  removeUser,
 } from "../controllers/authController.js";
 import {
   validateLoginInput,
@@ -18,6 +19,7 @@ router.post("/register",validateRegisterInput,  registerUser);
 router.post("/login", validateLoginInput, loginUser);
 router.post("/logout", logout);
 router.get("/getUsers", authenticateUser, isAdmin, getAllUser);
+router.delete("/users/:id",authenticateUser,isAdmin, removeUser);
 
 export default router;
 

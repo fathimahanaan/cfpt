@@ -4,6 +4,9 @@ import { NotFoundError } from "../error/customErrors.js";
 import Food from "../models/FoodModel.js";
 import Vehicle from "../models/VehicleModel.js";
 
+// -----------------------------
+// GET FOOD OPTIONS
+// -----------------------------
  export const getFoodOptions = async (req,res)=> {
   const food = await Food.find();
    if (!food) throw new NotFoundError("Food data is not found");
@@ -15,6 +18,9 @@ import Vehicle from "../models/VehicleModel.js";
    res.status(200).json(options);
 }
 
+// -----------------------------
+// GET ENERGY OPTIONS
+// -----------------------------
 export const getEnergyOptions = async (req, res) => {
   const energy = await Energy.find();
 
@@ -28,6 +34,9 @@ export const getEnergyOptions = async (req, res) => {
   res.status(200).json(options);
 };
 
+// -----------------------------
+// GET VEHICLE OPTIONS
+// -----------------------------
 export const getVehicleOptions = async (req, res) => {
   const { activity } = req.query;
 

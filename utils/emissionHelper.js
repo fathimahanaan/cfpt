@@ -1,5 +1,9 @@
 import { SimpleLinearRegression as SLR } from "ml-regression-simple-linear";
-
+// This function predicts future emission values using 
+// Simple Linear Regression (SLR). The regression setup 
+// and forecasting structure were implemented with 
+// guidance from ChatGPT based on the requirement 
+// to predict the next 7 days of emissions.
  
 export function fillMissingDays(data, startDate, endDate) {
   const result = [];
