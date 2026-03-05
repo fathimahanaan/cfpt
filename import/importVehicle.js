@@ -5,7 +5,7 @@ import csv from "csv-parser";
 import * as dotenv from "dotenv";
 import Vehicle from "../models/VehicleModel.js";
 
- 
+ //generated with the help of chatgpt
 dotenv.config({ path: "../.env" });
 
 console.log("Mongo URI:", process.env.MONGODB_URI);
@@ -13,10 +13,10 @@ console.log("Mongo URI:", process.env.MONGODB_URI);
 async function main() {
   try {
     await mongoose.connect(process.env.MONGODB_URI);
-    console.log("✅ Connected to MongoDB Atlas");
+    console.log(" Connected to MongoDB Atlas");
 
     await mongoose.connection.db.dropCollection("vehicles").catch(() => {});  
-    console.log("🧹 Existing 'vehicles' collection dropped (if existed).");
+    console.log("Existing 'vehicles' collection dropped (if existed).");
 
     const csvFile = path.join("../data/vehicleEmission.csv");  
     if (!fs.existsSync(csvFile)) {

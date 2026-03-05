@@ -5,7 +5,7 @@ import csv from "csv-parser";
 import * as dotenv from "dotenv";
 dotenv.config();
 import Food from "../models/FoodModel.js";
-
+//generated with the help of chatgpt
 async function main() {
   try {
     await mongoose.connect(process.env.MONGODB_URI);

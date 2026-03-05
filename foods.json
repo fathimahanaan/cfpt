@@ -1,0 +1,43 @@
+{"_id":{"$oid":"690616d5e428604edc3c4dc1"},"foodProduct":"Barley","totalEmission":1.18,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.262Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.262Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc7"},"foodProduct":"Cane Sugar","totalEmission":3.2,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.263Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.263Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4ddf"},"foodProduct":"Rapeseed Oil","totalEmission":3.77,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd6"},"foodProduct":"Onions & Leeks","totalEmission":0.5,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc5"},"foodProduct":"Berries & Grapes","totalEmission":1.53,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.263Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.263Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4ddb"},"foodProduct":"Peas","totalEmission":0.98,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd9"},"foodProduct":"Other Vegetables","totalEmission":0.53,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd3"},"foodProduct":"Nuts","totalEmission":0.43,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc2"},"foodProduct":"Beef (beef herd)","totalEmission":99.48,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.262Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.262Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dce"},"foodProduct":"Fish (farmed)","totalEmission":13.63,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dcb"},"foodProduct":"Coffee","totalEmission":28.53,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dda"},"foodProduct":"Palm Oil","totalEmission":7.32,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de4"},"foodProduct":"Soymilk","totalEmission":0.98,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de2"},"foodProduct":"Shrimps (farmed)","totalEmission":26.87,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dbf"},"foodProduct":"Apples","totalEmission":0.43,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.259Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.259Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd5"},"foodProduct":"Olive Oil","totalEmission":5.42,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc8"},"foodProduct":"Cassava","totalEmission":1.32,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.263Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.263Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc4"},"foodProduct":"Beet Sugar","totalEmission":1.81,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.263Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.263Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4ddc"},"foodProduct":"Pig Meat","totalEmission":12.31,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dde"},"foodProduct":"Poultry Meat","totalEmission":9.87,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de8"},"foodProduct":"Wheat & Rye","totalEmission":1.57,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dcf"},"foodProduct":"Groundnuts","totalEmission":3.23,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc9"},"foodProduct":"Cheese","totalEmission":23.88,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de1"},"foodProduct":"Root Vegetables","totalEmission":0.43,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dca"},"foodProduct":"Citrus Fruit","totalEmission":0.39,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd1"},"foodProduct":"Maize","totalEmission":1.7,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de9"},"foodProduct":"Wine","totalEmission":1.79,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dcc"},"foodProduct":"Dark Chocolate","totalEmission":46.65,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc6"},"foodProduct":"Brassicas","totalEmission":0.51,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.263Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.263Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd0"},"foodProduct":"Lamb & Mutton","totalEmission":39.72,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd2"},"foodProduct":"Milk","totalEmission":3.15,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de0"},"foodProduct":"Rice","totalEmission":4.45,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de3"},"foodProduct":"Soybean Oil","totalEmission":6.32,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de7"},"foodProduct":"Tomatoes","totalEmission":2.09,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc3"},"foodProduct":"Beef (dairy herd)","totalEmission":33.3,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.263Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.263Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd8"},"foodProduct":"Other Pulses","totalEmission":1.79,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4ddd"},"foodProduct":"Potatoes","totalEmission":0.46,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dc0"},"foodProduct":"Bananas","totalEmission":0.86,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.262Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.262Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dcd"},"foodProduct":"Eggs","totalEmission":4.67,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.264Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.264Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd7"},"foodProduct":"Other Fruit","totalEmission":1.05,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4dd4"},"foodProduct":"Oatmeal","totalEmission":2.48,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.265Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.265Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de6"},"foodProduct":"Tofu","totalEmission":3.16,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}
+{"_id":{"$oid":"690616d5e428604edc3c4de5"},"foodProduct":"Sunflower Oil","totalEmission":3.6,"__v":0,"createdAt":{"$date":"2025-11-01T14:19:01.266Z"},"updatedAt":{"$date":"2025-11-01T14:19:01.266Z"}}

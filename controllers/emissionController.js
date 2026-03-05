@@ -7,6 +7,7 @@ import Vehicle from "../models/VehicleModel.js";
 // -----------------------------
 // GET FOOD OPTIONS
 // -----------------------------
+//list of unique food products.
  export const getFoodOptions = async (req,res)=> {
   const food = await Food.find();
    if (!food) throw new NotFoundError("Food data is not found");
@@ -37,6 +38,8 @@ export const getEnergyOptions = async (req, res) => {
 // -----------------------------
 // GET VEHICLE OPTIONS
 // -----------------------------
+
+//Returns vehicle options (types, fuels, units) based on activity filter.
 export const getVehicleOptions = async (req, res) => {
   const { activity } = req.query;
 

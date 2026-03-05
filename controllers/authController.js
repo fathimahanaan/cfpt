@@ -21,6 +21,8 @@ import { BadRequestError } from "../error/customErrors.js";
 // Express.js (n.d.) Express API Reference – res.cookie(). 
 // Available at: https://expressjs.com/en/5x/api.html#res.cookie 
 // (Accessed: 1 March 2026).
+
+
 export const registerUser = async (req, res) => {
   const { password } = req.body;
   if (!password) throw new BadRequestError("Password is required");
@@ -44,11 +46,12 @@ export const registerUser = async (req, res) => {
     _id: newUser._id,
     role: newUser.role || "user",
   });
-const oneDay = 1000 * 60 * 60 * 24;
+const halfHour = 1000 * 60 * 30;
 
+//token as a cookie
 res.cookie("token", token, {
   httpOnly: true,
-  expires: new Date(Date.now() + oneDay),
+  expires: new Date(Date.now() + halfHour),
   secure: process.env.NODE_ENV === "production",
   sameSite: "lax",
 });
@@ -59,6 +62,8 @@ res.cookie("token", token, {
     token,
   });
 };
+
+//login
 export const loginUser = async (req, res) => {
   const { userId, password } = req.body;
   if (!userId || !password)
@@ -75,11 +80,11 @@ export const loginUser = async (req, res) => {
     _id: user._id,
     role: user.role,
   });
-const oneDay = 1000 * 60 * 60 * 24;
+const halfHour = 1000 * 60 * 30;
 
 res.cookie("token", token, {
   httpOnly: true,
-  expires: new Date(Date.now() + oneDay),
+  expires: new Date(Date.now() + halfHour),
   secure: process.env.NODE_ENV === "production",
   sameSite: "lax",
 });
@@ -93,7 +98,7 @@ res.cookie("token", token, {
     },
   });
 };
-
+//Set token cookie to “logout” with immediate expiry
 export const logout = async (req, res) => {
   res.cookie("token", "logout", {
     httpOnly: true,
