@@ -68,3 +68,5 @@ export function predictNextDaysML(filledData, days = 7) {
 
   return predictions;
 }
+
+//gfxfx
