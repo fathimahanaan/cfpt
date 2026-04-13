@@ -8,7 +8,7 @@ import { BadRequestError } from "../error/customErrors.js";
 
 // Authentication module implementation (Register, Login, Logout)
 //
-// References (Harvard style):
+ 
 //
 // uuid (n.d.) uuid – RFC4122 UUIDs for JavaScript. 
 // Available at: https://www.npmjs.com/package/uuid 
@@ -125,3 +125,4 @@ export const removeUser = async (req, res) => {
     message: "User removed successfully",
   });
 };
+//hgh

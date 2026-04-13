@@ -34,7 +34,7 @@ export const updateResource = async (req, res) => {
   const { category, title, fact, tip, image } = req.body;
   const { id } = req.params;
   const resources = await EducationalResources.findById(id);
-  if (!resources) throw NotFoundError("resoucres not found");
+  if (!resources) throw new NotFoundError("resoucres not found");
   resources.category = category;
   resources.title = title;
   resources.fact = fact;
